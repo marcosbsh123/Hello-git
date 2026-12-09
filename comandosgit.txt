@@ -7,4 +7,18 @@ Entramos al archivo para colocar todo fichero o directorio que no queremos que a
 Para esto agragamos en el archivo:
 **/.nombre_de_fichero
 
+git tag:
+Un git tag (etiqueta) es un marcador con nombre que apunta a un commit específico en el historial de Git, 
+normalmente para señalar versiones importantes del proyecto (como v1.0.0, v1.1.0 o release-1).
 
+# Crear una etiqueta anotada en el commit actual
+git tag -a v1.0.0 -m "Primera version estable"
+
+# Crear una etiqueta ligera en el commit actual
+git tag v0.1.0-prueba
+
+# Ver todas las etiquetas creadas
+git tag
+
+# Ver los detalles de una etiqueta anotada
+git show v1.0.0
