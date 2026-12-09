@@ -23,4 +23,4 @@ git tag
 # Ver los detalles de una etiqueta anotada
 git show v1.0.0
 
-Cambios 000
+Cambios PARA GITHUB
