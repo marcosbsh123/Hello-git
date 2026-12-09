@@ -1,1 +1,3 @@
-prueba 
+Crear un alias en git:
+
+git config --global alias.nombre_alias "escribes el comando" <-- sin agregar git
