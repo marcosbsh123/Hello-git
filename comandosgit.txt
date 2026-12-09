@@ -1,3 +1,10 @@
 Crear un alias en git:
-
 git config --global alias.nombre_alias "escribes el comando" <-- sin agregar git
+
+Crear archivo .gitignore:
+Hacemos un touch .gitignore.
+Entramos al archivo para colocar todo fichero o directorio que no queremos que aparezca en un commit.
+Para esto agragamos en el archivo:
+**/.nombre_de_fichero
+
+
